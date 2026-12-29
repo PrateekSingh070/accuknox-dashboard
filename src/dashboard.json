@@ -1,0 +1,28 @@
+[
+  {
+    "id": "cspm",
+    "name": "CSPM Executive Dashboard",
+    "widgets": [
+      { "id": "accounts", "name": "Cloud Accounts", "text": "Connected and disconnected cloud accounts.", "type": "donut", "visible": true, "stats": [{"label":"Connected","value":2,"color":"#3378cb"},{"label":"Disconnected","value":1,"color":"#c9dcf3"}] },
+      { "id": "risks", "name": "Cloud Account Risk Assessment", "text": "Security checks across connected cloud accounts.", "type": "donut", "visible": true, "stats": [{"label":"Failed","value":34,"color":"#d65a61"},{"label":"Warning","value":18,"color":"#edae46"},{"label":"Passed","value":112,"color":"#35a883"}] },
+      { "id": "resources", "name": "Cloud Resources", "text": "A summary of monitored cloud resources.", "type": "text", "visible": false }
+    ]
+  },
+  {
+    "id": "cwpp",
+    "name": "CWPP Dashboard",
+    "widgets": [
+      { "id": "namespace", "name": "Top 5 Namespace Specific Alerts", "text": "No active namespace alerts found.", "type": "empty", "visible": true },
+      { "id": "workload", "name": "Workload Alerts", "text": "No active workload alerts found.", "type": "empty", "visible": true },
+      { "id": "runtime", "name": "Runtime Events", "text": "Recent security events across workloads.", "type": "text", "visible": false }
+    ]
+  },
+  {
+    "id": "registry",
+    "name": "Registry Scan",
+    "widgets": [
+      { "id": "image-risk", "name": "Image Risk Assessment", "text": "Vulnerabilities found in scanned images.", "type": "bar", "visible": true, "stats":[{"label":"Critical","value":8,"color":"#a93446"},{"label":"High","value":24,"color":"#db7356"},{"label":"Medium","value":35,"color":"#f4c568"},{"label":"Low","value":17,"color":"#b8c4d0"}] },
+      { "id": "image-issues", "name": "Image Security Issues", "text": "Security issues by severity.", "type": "bar", "visible": true, "stats":[{"label":"Critical","value":3,"color":"#a93446"},{"label":"High","value":12,"color":"#db7356"},{"label":"Medium","value":18,"color":"#f4c568"},{"label":"Low","value":9,"color":"#b8c4d0"}] }
+    ]
+  }
+]
